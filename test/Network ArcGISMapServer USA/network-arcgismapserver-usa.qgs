@@ -1,0 +1,699 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="ArcGIS MapServer (Esri sample USA), EPSG:5070" saveDateTime="2026-12-03T11:34:32" saveUser="ubuntu" saveUserFull="Ubuntu" version="4.4.0-Auckland">
+  <homePath path=""/>
+  <title>ArcGIS MapServer (Esri sample USA), EPSG:5070</title>
+  <transaction mode="Disabled"/>
+  <projectFlags set="0"/>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["NAD83 / Conus Albers",BASEGEOGCRS["NAD83",DATUM["North American Datum 1983",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4269]],CONVERSION["Conus Albers",METHOD["Albers Equal Area",ID["EPSG",9822]],PARAMETER["Latitude of false origin",23,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8821]],PARAMETER["Longitude of false origin",-96,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8822]],PARAMETER["Latitude of 1st standard parallel",29.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8823]],PARAMETER["Latitude of 2nd standard parallel",45.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8824]],PARAMETER["Easting at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8826]],PARAMETER["Northing at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8827]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Data analysis and small scale data presentation for contiguous lower 48 states."],AREA["United States (USA) - CONUS onshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming."],BBOX[24.41,-124.79,49.38,-66.91]],ID["EPSG",5070]]</wkt>
+      <proj4>+proj=aea +lat_0=23 +lon_0=-96 +lat_1=29.5 +lat_2=45.5 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+      <srsid>28001</srsid>
+      <srid>5070</srid>
+      <authid>EPSG:5070</authid>
+      <description>NAD83 / Conus Albers</description>
+      <projectionacronym>aea</projectionacronym>
+      <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <verticalCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt></wkt>
+      <proj4></proj4>
+      <srsid>0</srsid>
+      <srid>0</srid>
+      <authid></authid>
+      <description></description>
+      <projectionacronym></projectionacronym>
+      <ellipsoidacronym></ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </verticalCrs>
+  <elevation-shading-renderer combined-method="0" edl-distance="0.5" edl-distance-unit="0" edl-is-active="1" edl-strength="1000" hillshading-is-active="0" hillshading-is-multidirectional="0" hillshading-z-factor="1" is-active="0" light-altitude="45" light-azimuth="315"/>
+  <layer-tree-group>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layer-tree-layer checked="Qt::Checked" expanded="1" id="USA__Esri_sample_server__8b1ae15c_3e78_492c_93eb_e99c8572ff65" legend_exp="" legend_split_behavior="0" name="USA (Esri sample server)" patch_size="-1,-1" providerKey="arcgismapserver" source=" crs='EPSG:4326' format='PNG32' layer='' url='https://sampleserver6.arcgisonline.com/arcgis/rest/services/USA/MapServer'">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <custom-order enabled="0">
+      <item>USA__Esri_sample_server__8b1ae15c_3e78_492c_93eb_e99c8572ff65</item>
+    </custom-order>
+  </layer-tree-group>
+  <snapping-settings enabled="0" intersection-snapping="0" maxScale="0" minScale="0" mode="2" scaleDependencyMode="0" self-snapping="0" tolerance="12" type="1" unit="1">
+    <individual-layer-settings/>
+  </snapping-settings>
+  <relations/>
+  <polymorphicRelations/>
+  <main-annotation-layer autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="0" layerType="Annotation" legendPlaceholderImage="" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" type="annotation">
+    <id>Annotations_763ac7a4_a642_447c_993e_4826c03186ad</id>
+    <datasource></datasource>
+    <layername>Annotations</layername>
+    <srs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["NAD83 / Conus Albers",BASEGEOGCRS["NAD83",DATUM["North American Datum 1983",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4269]],CONVERSION["Conus Albers",METHOD["Albers Equal Area",ID["EPSG",9822]],PARAMETER["Latitude of false origin",23,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8821]],PARAMETER["Longitude of false origin",-96,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8822]],PARAMETER["Latitude of 1st standard parallel",29.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8823]],PARAMETER["Latitude of 2nd standard parallel",45.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8824]],PARAMETER["Easting at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8826]],PARAMETER["Northing at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8827]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Data analysis and small scale data presentation for contiguous lower 48 states."],AREA["United States (USA) - CONUS onshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming."],BBOX[24.41,-124.79,49.38,-66.91]],ID["EPSG",5070]]</wkt>
+        <proj4>+proj=aea +lat_0=23 +lon_0=-96 +lat_1=29.5 +lat_2=45.5 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+        <srsid>28001</srsid>
+        <srid>5070</srid>
+        <authid>EPSG:5070</authid>
+        <description>NAD83 / Conus Albers</description>
+        <projectionacronym>aea</projectionacronym>
+        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </srs>
+    <resourceMetadata>
+      <identifier></identifier>
+      <parentidentifier></parentidentifier>
+      <language></language>
+      <type></type>
+      <title></title>
+      <abstract></abstract>
+      <links/>
+      <dates/>
+      <fees></fees>
+      <encoding></encoding>
+      <crs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt></wkt>
+          <proj4></proj4>
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid></authid>
+          <description></description>
+          <projectionacronym></projectionacronym>
+          <ellipsoidacronym></ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </crs>
+      <extent/>
+    </resourceMetadata>
+    <items/>
+    <flags>
+      <Identifiable>1</Identifiable>
+      <Removable>1</Removable>
+      <Searchable>1</Searchable>
+      <Private>0</Private>
+    </flags>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layerOpacity>1</layerOpacity>
+    <blendMode>0</blendMode>
+    <paintEffect/>
+  </main-annotation-layer>
+  <projectlayers>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="0" layerType="Raster" legendPlaceholderImage="" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" type="raster">
+      <extent>
+        <xmin>-178.21759838199997716</xmin>
+        <ymin>18.92178634600003306</ymin>
+        <xmax>-66.96927110499996161</xmax>
+        <ymax>71.40623554800004058</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>-178.21759838199997716</xmin>
+        <ymin>18.92178634600003306</ymin>
+        <xmax>-66.96927110499996161</xmax>
+        <ymax>71.40623554800004058</ymax>
+      </wgs84extent>
+      <id>USA__Esri_sample_server__8b1ae15c_3e78_492c_93eb_e99c8572ff65</id>
+      <datasource> crs='EPSG:4326' format='PNG32' layer='' url='https://sampleserver6.arcgisonline.com/arcgis/rest/services/USA/MapServer'</datasource>
+      <timestamp>2026-12-03T11:34:32</timestamp>
+      <layername>USA (Esri sample server)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier>https://sampleserver6.arcgisonline.com/arcgis/rest/services/USA/MapServer</identifier>
+        <parentidentifier>https://sampleserver6.arcgisonline.com/arcgis/rest/services/USA/MapServer</parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <keywords vocabulary="keywords">
+          <keyword>usa</keyword>
+          <keyword> sample</keyword>
+        </keywords>
+        <links>
+          <link description="" format="" mimeType="" name="Source" size="" type="WWW:LINK" url="https://sampleserver6.arcgisonline.com/arcgis/rest/services/USA/MapServer"/>
+        </links>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial crs="EPSG:4326" dimensions="2" maxx="-66.96927110499996161" maxy="71.40623554800004058" maxz="nan" minx="-178.21759838199997716" miny="18.92178634600003306" minz="nan"/>
+        </extent>
+      </resourceMetadata>
+      <provider>arcgismapserver</provider>
+      <noData>
+        <noDataList bandNo="1" useSrcNoData="0"/>
+      </noData>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal bandNumber="1" enabled="0" fetchMode="0" mode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation band="1" enabled="0" mode="RepresentsElevationSurface" symbology="Line" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{6a1f94e1-55dd-4ab0-9f22-6cb778ec0182}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="190,207,80,255,rgb:0.7450981,0.8117647,0.3137255,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{9e7f266d-ded8-47bb-befe-b2b6bf1a755c}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="190,207,80,255,rgb:0.7450981,0.8117647,0.3137255,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+                <Option name="outline_style" type="QString" value="no"/>
+                <Option name="outline_width" type="QString" value="0.26"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+      </elevation>
+      <customproperties>
+        <Option type="Map">
+          <Option name="identify/format" type="QString" value="Feature"/>
+        </Option>
+      </customproperties>
+      <mapTip enabled="1"></mapTip>
+      <pipe-data-defined-properties>
+        <Option type="Map">
+          <Option name="name" type="QString" value=""/>
+          <Option name="properties"/>
+          <Option name="type" type="QString" value="collection"/>
+        </Option>
+      </pipe-data-defined-properties>
+      <pipe>
+        <provider>
+          <resampling enabled="false" maxOversampling="2" zoomedInResamplingMethod="nearestNeighbour" zoomedOutResamplingMethod="nearestNeighbour"/>
+        </provider>
+        <rasterrenderer alphaBand="-1" band="1" nodataColor="" opacity="1" type="singlebandcolordata">
+          <rasterTransparency/>
+          <minMaxOrigin>
+            <limits>None</limits>
+            <extent>WholeRaster</extent>
+            <statAccuracy>Estimated</statAccuracy>
+            <cumulativeCutLower>0.02</cumulativeCutLower>
+            <cumulativeCutUpper>0.98</cumulativeCutUpper>
+            <stdDevFactor>2</stdDevFactor>
+          </minMaxOrigin>
+        </rasterrenderer>
+        <brightnesscontrast brightness="0" contrast="0" gamma="1"/>
+        <huesaturation colorizeBlue="128" colorizeGreen="128" colorizeOn="0" colorizeRed="255" colorizeStrength="100" grayscaleMode="0" invertColors="0" saturation="0"/>
+        <rasterresampler maxOversampling="2"/>
+        <resamplingStage>resamplingFilter</resamplingStage>
+      </pipe>
+      <blendMode>0</blendMode>
+      <legend/>
+    </maplayer>
+  </projectlayers>
+  <layerorder>
+    <layer id="USA__Esri_sample_server__8b1ae15c_3e78_492c_93eb_e99c8572ff65"/>
+  </layerorder>
+  <labelEngineSettings/>
+  <properties name="properties">
+    <properties name="Digitizing">
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <properties name="Gui">
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <properties name="Measurement">
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
+    <properties name="PAL">
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
+    <properties name="Paths">
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <properties name="PositionPrecision">
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <properties name="SpatialRefSys">
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+    <properties name="Digitizing">
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <properties name="Gui">
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <properties name="Measurement">
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
+    <properties name="PAL">
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
+    <properties name="Paths">
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <properties name="PositionPrecision">
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <properties name="SpatialRefSys">
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+  </properties>
+  <dataDefinedServerProperties>
+    <Option type="Map">
+      <Option name="name" type="QString" value=""/>
+      <Option name="properties"/>
+      <Option name="type" type="QString" value="collection"/>
+    </Option>
+  </dataDefinedServerProperties>
+  <visibility-presets/>
+  <transformContext/>
+  <projectMetadata>
+    <identifier></identifier>
+    <parentidentifier></parentidentifier>
+    <language></language>
+    <type></type>
+    <title>ArcGIS MapServer (Esri sample USA), EPSG:5070</title>
+    <abstract></abstract>
+    <links/>
+    <dates>
+      <date type="Created" value="2026-12-03T11:34:31"/>
+    </dates>
+    <author>Ubuntu</author>
+    <creation>2026-12-03T11:34:31</creation>
+  </projectMetadata>
+  <Annotations/>
+  <Layouts/>
+  <ElevationProfiles/>
+  <SelectiveMaskingSourceSets/>
+  <mapViewDocks3D/>
+  <Bookmarks/>
+  <Sensors/>
+  <ProjectViewSettings UseProjectScales="0" rotation="0">
+    <Scales/>
+    <DefaultViewExtent xmax="3048759.38749239686876535" xmin="-2950365.50941882934421301" ymax="3340311.72238448122516274" ymin="108979.52220510826737154">
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["NAD83 / Conus Albers",BASEGEOGCRS["NAD83",DATUM["North American Datum 1983",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4269]],CONVERSION["Conus Albers",METHOD["Albers Equal Area",ID["EPSG",9822]],PARAMETER["Latitude of false origin",23,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8821]],PARAMETER["Longitude of false origin",-96,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8822]],PARAMETER["Latitude of 1st standard parallel",29.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8823]],PARAMETER["Latitude of 2nd standard parallel",45.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8824]],PARAMETER["Easting at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8826]],PARAMETER["Northing at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8827]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Data analysis and small scale data presentation for contiguous lower 48 states."],AREA["United States (USA) - CONUS onshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming."],BBOX[24.41,-124.79,49.38,-66.91]],ID["EPSG",5070]]</wkt>
+        <proj4>+proj=aea +lat_0=23 +lon_0=-96 +lat_1=29.5 +lat_2=45.5 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+        <srsid>28001</srsid>
+        <srid>5070</srid>
+        <authid>EPSG:5070</authid>
+        <description>NAD83 / Conus Albers</description>
+        <projectionacronym>aea</projectionacronym>
+        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </DefaultViewExtent>
+  </ProjectViewSettings>
+  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///">
+    <databases/>
+  </ProjectStyleSettings>
+  <ProjectTimeSettings cumulativeTemporalRange="0" frameRate="1" timeStep="1" timeStepUnit="h" totalMovieFrames="100"/>
+  <ElevationProperties FilterInvertSlider="0">
+    <terrainProvider type="flat">
+      <TerrainProvider offset="0" scale="1"/>
+    </terrainProvider>
+  </ElevationProperties>
+  <ProjectDisplaySettings CoordinateAxisOrder="Default" CoordinateType="MapCrs">
+    <BearingFormat id="bearing">
+      <Option type="Map">
+        <Option name="decimal_separator" type="invalid"/>
+        <Option name="decimals" type="int" value="6"/>
+        <Option name="direction_format" type="int" value="0"/>
+        <Option name="rounding_type" type="int" value="0"/>
+        <Option name="show_plus" type="bool" value="false"/>
+        <Option name="show_thousand_separator" type="bool" value="true"/>
+        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="thousand_separator" type="invalid"/>
+      </Option>
+    </BearingFormat>
+    <GeographicCoordinateFormat id="geographiccoordinate">
+      <Option type="Map">
+        <Option name="angle_format" type="QString" value="DecimalDegrees"/>
+        <Option name="decimal_separator" type="invalid"/>
+        <Option name="decimals" type="int" value="6"/>
+        <Option name="rounding_type" type="int" value="0"/>
+        <Option name="show_leading_degree_zeros" type="bool" value="false"/>
+        <Option name="show_leading_zeros" type="bool" value="false"/>
+        <Option name="show_plus" type="bool" value="false"/>
+        <Option name="show_suffix" type="bool" value="false"/>
+        <Option name="show_thousand_separator" type="bool" value="true"/>
+        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="thousand_separator" type="invalid"/>
+      </Option>
+    </GeographicCoordinateFormat>
+    <CoordinateCustomCrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+        <srsid>3452</srsid>
+        <srid>4326</srid>
+        <authid>EPSG:4326</authid>
+        <description>WGS 84</description>
+        <projectionacronym>longlat</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>true</geographicflag>
+      </spatialrefsys>
+    </CoordinateCustomCrs>
+  </ProjectDisplaySettings>
+  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="">
+    <timeStampFields/>
+  </ProjectGpsSettings>
+</qgis>

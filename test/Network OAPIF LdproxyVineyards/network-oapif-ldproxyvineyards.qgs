@@ -1,0 +1,949 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="OGC API - Features (ldproxy vineyards), EPSG:3035" saveDateTime="2026-12-03T11:34:27" saveUser="ubuntu" saveUserFull="Ubuntu" version="4.4.0-Auckland">
+  <homePath path=""/>
+  <title>OGC API - Features (ldproxy vineyards), EPSG:3035</title>
+  <transaction mode="Disabled"/>
+  <projectFlags set="0"/>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["ETRS89-extended / LAEA Europe",BASEGEOGCRS["ETRS89",ENSEMBLE["European Terrestrial Reference System 1989 ensemble",MEMBER["European Terrestrial Reference Frame 1989"],MEMBER["European Terrestrial Reference Frame 1990"],MEMBER["European Terrestrial Reference Frame 1991"],MEMBER["European Terrestrial Reference Frame 1992"],MEMBER["European Terrestrial Reference Frame 1993"],MEMBER["European Terrestrial Reference Frame 1994"],MEMBER["European Terrestrial Reference Frame 1996"],MEMBER["European Terrestrial Reference Frame 1997"],MEMBER["European Terrestrial Reference Frame 2000"],MEMBER["European Terrestrial Reference Frame 2005"],MEMBER["European Terrestrial Reference Frame 2014"],MEMBER["European Terrestrial Reference Frame 2020"],ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[0.1]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4258]],CONVERSION["Europe Equal Area 2001",METHOD["Lambert Azimuthal Equal Area",ID["EPSG",9820]],PARAMETER["Latitude of natural origin",52,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",10,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",4321000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",3210000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (Y)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (X)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Statistical analysis."],AREA["Europe - European Union (EU) countries and candidates. Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Iceland; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal including Madeira and Azores; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain including Canary Islands; Sweden; Switzerland; Türkiye (Turkey); United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State."],BBOX[24.6,-35.58,84.73,44.83]],ID["EPSG",3035]]</wkt>
+      <proj4>+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs</proj4>
+      <srsid>1000</srsid>
+      <srid>3035</srid>
+      <authid>EPSG:3035</authid>
+      <description>ETRS89-extended / LAEA Europe</description>
+      <projectionacronym>laea</projectionacronym>
+      <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <verticalCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt></wkt>
+      <proj4></proj4>
+      <srsid>0</srsid>
+      <srid>0</srid>
+      <authid></authid>
+      <description></description>
+      <projectionacronym></projectionacronym>
+      <ellipsoidacronym></ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </verticalCrs>
+  <elevation-shading-renderer combined-method="0" edl-distance="0.5" edl-distance-unit="0" edl-is-active="1" edl-strength="1000" hillshading-is-active="0" hillshading-is-multidirectional="0" hillshading-z-factor="1" is-active="0" light-altitude="45" light-azimuth="315"/>
+  <layer-tree-group>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layer-tree-layer checked="Qt::Checked" expanded="1" id="Vineyards__ldproxy__8578f432_294a_4eb1_8756_b9151bf43e23" legend_exp="" legend_split_behavior="0" name="Vineyards (ldproxy)" patch_size="-1,-1" providerKey="OAPIF" source=" restrictToRequestBBOX='1' typename='vineyards' url='https://demo.ldproxy.net/vineyards'">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <custom-order enabled="0">
+      <item>Vineyards__ldproxy__8578f432_294a_4eb1_8756_b9151bf43e23</item>
+    </custom-order>
+  </layer-tree-group>
+  <snapping-settings enabled="0" intersection-snapping="0" maxScale="0" minScale="0" mode="2" scaleDependencyMode="0" self-snapping="0" tolerance="12" type="1" unit="1">
+    <individual-layer-settings>
+      <layer-setting enabled="1" id="Vineyards__ldproxy__8578f432_294a_4eb1_8756_b9151bf43e23" maxScale="0" minScale="0" tolerance="12" type="1" units="1"/>
+    </individual-layer-settings>
+  </snapping-settings>
+  <relations/>
+  <polymorphicRelations/>
+  <main-annotation-layer autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="0" layerType="Annotation" legendPlaceholderImage="" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" type="annotation">
+    <id>Annotations_763ac7a4_a642_447c_993e_4826c03186ad</id>
+    <datasource></datasource>
+    <layername>Annotations</layername>
+    <srs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["ETRS89-extended / LAEA Europe",BASEGEOGCRS["ETRS89",ENSEMBLE["European Terrestrial Reference System 1989 ensemble",MEMBER["European Terrestrial Reference Frame 1989"],MEMBER["European Terrestrial Reference Frame 1990"],MEMBER["European Terrestrial Reference Frame 1991"],MEMBER["European Terrestrial Reference Frame 1992"],MEMBER["European Terrestrial Reference Frame 1993"],MEMBER["European Terrestrial Reference Frame 1994"],MEMBER["European Terrestrial Reference Frame 1996"],MEMBER["European Terrestrial Reference Frame 1997"],MEMBER["European Terrestrial Reference Frame 2000"],MEMBER["European Terrestrial Reference Frame 2005"],MEMBER["European Terrestrial Reference Frame 2014"],MEMBER["European Terrestrial Reference Frame 2020"],ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[0.1]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4258]],CONVERSION["Europe Equal Area 2001",METHOD["Lambert Azimuthal Equal Area",ID["EPSG",9820]],PARAMETER["Latitude of natural origin",52,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",10,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",4321000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",3210000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (Y)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (X)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Statistical analysis."],AREA["Europe - European Union (EU) countries and candidates. Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Iceland; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal including Madeira and Azores; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain including Canary Islands; Sweden; Switzerland; Türkiye (Turkey); United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State."],BBOX[24.6,-35.58,84.73,44.83]],ID["EPSG",3035]]</wkt>
+        <proj4>+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs</proj4>
+        <srsid>1000</srsid>
+        <srid>3035</srid>
+        <authid>EPSG:3035</authid>
+        <description>ETRS89-extended / LAEA Europe</description>
+        <projectionacronym>laea</projectionacronym>
+        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </srs>
+    <resourceMetadata>
+      <identifier></identifier>
+      <parentidentifier></parentidentifier>
+      <language></language>
+      <type></type>
+      <title></title>
+      <abstract></abstract>
+      <links/>
+      <dates/>
+      <fees></fees>
+      <encoding></encoding>
+      <crs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt></wkt>
+          <proj4></proj4>
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid></authid>
+          <description></description>
+          <projectionacronym></projectionacronym>
+          <ellipsoidacronym></ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </crs>
+      <extent/>
+    </resourceMetadata>
+    <items/>
+    <flags>
+      <Identifiable>1</Identifiable>
+      <Removable>1</Removable>
+      <Searchable>1</Searchable>
+      <Private>0</Private>
+    </flags>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layerOpacity>1</layerOpacity>
+    <blendMode>0</blendMode>
+    <paintEffect/>
+  </main-annotation-layer>
+  <projectlayers>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="MultiPolygon">
+      <extent>
+        <xmin>302715.81273913593031466</xmin>
+        <ymin>5428586.33311865851283073</ymin>
+        <xmax>458816.58904473466100171</xmax>
+        <ymax>5610363.95230306964367628</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>6.21145817197792116</xmin>
+        <ymin>48.97865488432782399</ymin>
+        <xmax>8.43684256877680738</xmax>
+        <ymax>50.64368103537638177</ymax>
+      </wgs84extent>
+      <id>Vineyards__ldproxy__8578f432_294a_4eb1_8756_b9151bf43e23</id>
+      <datasource> restrictToRequestBBOX='1' typename='vineyards' url='https://demo.ldproxy.net/vineyards'</datasource>
+      <layername>Vineyards (ldproxy)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["ETRS89 / UTM zone 32N",BASEGEOGCRS["ETRS89",ENSEMBLE["European Terrestrial Reference System 1989 ensemble",MEMBER["European Terrestrial Reference Frame 1989"],MEMBER["European Terrestrial Reference Frame 1990"],MEMBER["European Terrestrial Reference Frame 1991"],MEMBER["European Terrestrial Reference Frame 1992"],MEMBER["European Terrestrial Reference Frame 1993"],MEMBER["European Terrestrial Reference Frame 1994"],MEMBER["European Terrestrial Reference Frame 1996"],MEMBER["European Terrestrial Reference Frame 1997"],MEMBER["European Terrestrial Reference Frame 2000"],MEMBER["European Terrestrial Reference Frame 2005"],MEMBER["European Terrestrial Reference Frame 2014"],MEMBER["European Terrestrial Reference Frame 2020"],ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[0.1]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4258]],CONVERSION["UTM zone 32N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",9,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Europe between 6°E and 12°E: Austria; Denmark - onshore and offshore; Germany - onshore and offshore; Italy - onshore and offshore; Norway including Svalbard - onshore and offshore; Spain - offshore."],BBOX[36.53,6,84.01,12.01]],USAGE[SCOPE["Pan-European conformal mapping at scales larger than 1:500,000."],AREA["Europe between 6°E and 12°E and approximately 36°30'N to 84°N."],BBOX[36.53,6,84.01,12.01]],ID["EPSG",25832]]</wkt>
+          <proj4>+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+          <srsid>2105</srsid>
+          <srid>25832</srid>
+          <authid>EPSG:25832</authid>
+          <description>ETRS89 / UTM zone 32N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier>https://demo.ldproxy.net/vineyards/collections/vineyards?f=json</identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title>Vineyards</title>
+        <abstract>The vineyard register constitutes the authorized list of names of single vineyards, vineyards clusters (Großlagen), sub-regions (Bereiche) and wine-growing regions (Anbaugebiete) for the protected designation of origin for wines in the German state Rhineland-Palatinate. It is managed by the Chamber of Agriculture of Rhineland-Palatinate (Landwirtschaftskammer RLP).&lt;br>
+The data for each vineyard includes the vineyard register number, the wine-growing region, the sub-region, the vineyard cluster, the name of the single vineyard, the village(s), the cadastral district(s) and the area with vines in hectares. The six-digit vineyard register number contains in the first digit the wine-growing region, in the second digit the sub-region, in the third and fourth digit the vineyard cluster and in the fifth and sixth digit the single vineyard.
+</abstract>
+        <contact>
+          <name>Clemens Portele</name>
+          <organization></organization>
+          <position></position>
+          <voice></voice>
+          <fax></fax>
+          <email>portele@interactive-instruments.de</email>
+          <role></role>
+        </contact>
+        <links>
+          <link description="This document as HTML" format="" mimeType="text/html" name="alternate" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards?f=html"/>
+          <link description="Queryable attributes" format="" mimeType="" name="http://www.opengis.net/def/rel/ogc/1.0/queryables" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/queryables"/>
+          <link description="Schema of features in 'Vineyards (returnables and receivables)'" format="" mimeType="" name="http://www.opengis.net/def/rel/ogc/1.0/schema" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/schema"/>
+          <link description="Sortable attributes" format="" mimeType="" name="http://www.opengis.net/def/rel/ogc/1.0/sortables" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/sortables"/>
+          <link description="Styles to render the data in maps" format="" mimeType="" name="http://www.opengis.net/def/rel/ogc/1.0/styles" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/styles"/>
+          <link description="Access the data as vector tiles" format="" mimeType="" name="http://www.opengis.net/def/rel/ogc/1.0/tilesets-vector" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/tiles"/>
+          <link description="Access the features in the collection 'Vineyards' as CSV" format="" mimeType="text/csv" name="items" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/items?f=csv"/>
+          <link description="Access the features in the collection 'Vineyards' as FlatGeobuf" format="" mimeType="application/flatgeobuf" name="items" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/items?f=fgb"/>
+          <link description="Access the features in the collection 'Vineyards' as HTML" format="" mimeType="text/html" name="items" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/items?f=html"/>
+          <link description="Access the features in the collection 'Vineyards' as JSON-FG" format="" mimeType="application/geo+json" name="items" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/items?f=json&amp;profile=jsonfg"/>
+          <link description="Access the features in the collection 'Vineyards' as GeoJSON" format="" mimeType="application/geo+json" name="items" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/items?f=json&amp;profile=rfc7946"/>
+          <link description="Access a web map with the data" format="" mimeType="" name="ldp-map" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards/styles/default?f=html"/>
+          <link description="Datenlizenz Deutschland - Namensnennung - Version 2.0" format="" mimeType="" name="license" size="" type="WWW:LINK" url="https://www.govdata.de/dl-de/by-2-0"/>
+          <link description="This document" format="" mimeType="application/json" name="self" size="" type="WWW:LINK" url="https://demo.ldproxy.net/vineyards/collections/vineyards?f=json"/>
+        </links>
+        <dates/>
+        <fees></fees>
+        <license>Datenlizenz Deutschland - Namensnennung - Version 2.0</license>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt></wkt>
+            <proj4>+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+            <srsid>2105</srsid>
+            <srid>25832</srid>
+            <authid>EPSG:25832</authid>
+            <description>ETRS89 / UTM zone 32N</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym></ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial crs="OGC:CRS84" dimensions="2" maxx="8.41790339187279457" maxy="50.61389348807117017" maxz="nan" minx="6.30213484479397223" miny="49.00870173627914994" minz="nan"/>
+          <temporal>
+            <instant>2022-07-04T00:00:00Z</instant>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">OAPIF</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="" fixedDuration="0" limitMode="0" mode="0" startExpression="" startField="">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="1" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{adb4f086-5729-41b1-9326-4f61701b1a2f}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{6ef73103-c7ef-496d-ba4d-2c714572430e}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="140,43,41,255,rgb:0.5490196,0.1680323,0.1596704,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{a789143d-398b-4137-824f-4a00b6fac7ba}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="140,43,41,255,rgb:0.5490196,0.1680323,0.1596704,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="singleSymbol">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{21579da0-408f-4f6a-afd3-7381197f355a}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="142,68,173,120,rgb:0.5568628,0.2666667,0.6784314,0.4705882"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="91,44,111,255,rgb:0.3568628,0.172549,0.4352941,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="name">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="area_ha">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="region">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="subregion">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="cluster">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="village">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="village_info">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="cadastraldistrict">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="searchfield1">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="searchfield2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="date">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="name" index="0" name=""/>
+        <alias field="area_ha" index="1" name=""/>
+        <alias field="region" index="2" name=""/>
+        <alias field="subregion" index="3" name=""/>
+        <alias field="cluster" index="4" name=""/>
+        <alias field="village" index="5" name=""/>
+        <alias field="village_info" index="6" name=""/>
+        <alias field="cadastraldistrict" index="7" name=""/>
+        <alias field="searchfield1" index="8" name=""/>
+        <alias field="searchfield2" index="9" name=""/>
+        <alias field="date" index="10" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="name"/>
+        <default applyOnUpdate="0" expression="" field="area_ha"/>
+        <default applyOnUpdate="0" expression="" field="region"/>
+        <default applyOnUpdate="0" expression="" field="subregion"/>
+        <default applyOnUpdate="0" expression="" field="cluster"/>
+        <default applyOnUpdate="0" expression="" field="village"/>
+        <default applyOnUpdate="0" expression="" field="village_info"/>
+        <default applyOnUpdate="0" expression="" field="cadastraldistrict"/>
+        <default applyOnUpdate="0" expression="" field="searchfield1"/>
+        <default applyOnUpdate="0" expression="" field="searchfield2"/>
+        <default applyOnUpdate="0" expression="" field="date"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="name" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="area_ha" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="region" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="subregion" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="cluster" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="village" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="village_info" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="cadastraldistrict" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="searchfield1" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="searchfield2" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="date" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="name"/>
+        <constraint desc="" exp="" field="area_ha"/>
+        <constraint desc="" exp="" field="region"/>
+        <constraint desc="" exp="" field="subregion"/>
+        <constraint desc="" exp="" field="cluster"/>
+        <constraint desc="" exp="" field="village"/>
+        <constraint desc="" exp="" field="village_info"/>
+        <constraint desc="" exp="" field="cadastraldistrict"/>
+        <constraint desc="" exp="" field="searchfield1"/>
+        <constraint desc="" exp="" field="searchfield2"/>
+        <constraint desc="" exp="" field="date"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+  </projectlayers>
+  <layerorder>
+    <layer id="Vineyards__ldproxy__8578f432_294a_4eb1_8756_b9151bf43e23"/>
+  </layerorder>
+  <labelEngineSettings/>
+  <properties name="properties">
+    <properties name="Digitizing">
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <properties name="Gui">
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <properties name="Measurement">
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
+    <properties name="PAL">
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
+    <properties name="Paths">
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <properties name="PositionPrecision">
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <properties name="SpatialRefSys">
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+    <properties name="Digitizing">
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <properties name="Gui">
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <properties name="Measurement">
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
+    <properties name="PAL">
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
+    <properties name="Paths">
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <properties name="PositionPrecision">
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <properties name="SpatialRefSys">
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+  </properties>
+  <dataDefinedServerProperties>
+    <Option type="Map">
+      <Option name="name" type="QString" value=""/>
+      <Option name="properties"/>
+      <Option name="type" type="QString" value="collection"/>
+    </Option>
+  </dataDefinedServerProperties>
+  <visibility-presets/>
+  <transformContext/>
+  <projectMetadata>
+    <identifier></identifier>
+    <parentidentifier></parentidentifier>
+    <language></language>
+    <type></type>
+    <title>OGC API - Features (ldproxy vineyards), EPSG:3035</title>
+    <abstract></abstract>
+    <links/>
+    <dates>
+      <date type="Created" value="2026-12-03T11:34:26"/>
+    </dates>
+    <author>Ubuntu</author>
+    <creation>2026-12-03T11:34:26</creation>
+  </projectMetadata>
+  <Annotations/>
+  <Layouts/>
+  <ElevationProfiles/>
+  <SelectiveMaskingSourceSets/>
+  <mapViewDocks3D/>
+  <Bookmarks/>
+  <Sensors/>
+  <ProjectViewSettings UseProjectScales="0" rotation="0">
+    <Scales/>
+    <DefaultViewExtent xmax="4114381.24254502402618527" xmin="4105418.6651302301324904" ymax="2987460.71006668917834759" ymin="2978224.42722912086173892">
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["ETRS89-extended / LAEA Europe",BASEGEOGCRS["ETRS89",ENSEMBLE["European Terrestrial Reference System 1989 ensemble",MEMBER["European Terrestrial Reference Frame 1989"],MEMBER["European Terrestrial Reference Frame 1990"],MEMBER["European Terrestrial Reference Frame 1991"],MEMBER["European Terrestrial Reference Frame 1992"],MEMBER["European Terrestrial Reference Frame 1993"],MEMBER["European Terrestrial Reference Frame 1994"],MEMBER["European Terrestrial Reference Frame 1996"],MEMBER["European Terrestrial Reference Frame 1997"],MEMBER["European Terrestrial Reference Frame 2000"],MEMBER["European Terrestrial Reference Frame 2005"],MEMBER["European Terrestrial Reference Frame 2014"],MEMBER["European Terrestrial Reference Frame 2020"],ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[0.1]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4258]],CONVERSION["Europe Equal Area 2001",METHOD["Lambert Azimuthal Equal Area",ID["EPSG",9820]],PARAMETER["Latitude of natural origin",52,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",10,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",4321000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",3210000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (Y)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (X)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Statistical analysis."],AREA["Europe - European Union (EU) countries and candidates. Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Iceland; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal including Madeira and Azores; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain including Canary Islands; Sweden; Switzerland; Türkiye (Turkey); United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State."],BBOX[24.6,-35.58,84.73,44.83]],ID["EPSG",3035]]</wkt>
+        <proj4>+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs</proj4>
+        <srsid>1000</srsid>
+        <srid>3035</srid>
+        <authid>EPSG:3035</authid>
+        <description>ETRS89-extended / LAEA Europe</description>
+        <projectionacronym>laea</projectionacronym>
+        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </DefaultViewExtent>
+  </ProjectViewSettings>
+  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///">
+    <databases/>
+  </ProjectStyleSettings>
+  <ProjectTimeSettings cumulativeTemporalRange="0" frameRate="1" timeStep="1" timeStepUnit="h" totalMovieFrames="100"/>
+  <ElevationProperties FilterInvertSlider="0">
+    <terrainProvider type="flat">
+      <TerrainProvider offset="0" scale="1"/>
+    </terrainProvider>
+  </ElevationProperties>
+  <ProjectDisplaySettings CoordinateAxisOrder="Default" CoordinateType="MapCrs">
+    <BearingFormat id="bearing">
+      <Option type="Map">
+        <Option name="decimal_separator" type="invalid"/>
+        <Option name="decimals" type="int" value="6"/>
+        <Option name="direction_format" type="int" value="0"/>
+        <Option name="rounding_type" type="int" value="0"/>
+        <Option name="show_plus" type="bool" value="false"/>
+        <Option name="show_thousand_separator" type="bool" value="true"/>
+        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="thousand_separator" type="invalid"/>
+      </Option>
+    </BearingFormat>
+    <GeographicCoordinateFormat id="geographiccoordinate">
+      <Option type="Map">
+        <Option name="angle_format" type="QString" value="DecimalDegrees"/>
+        <Option name="decimal_separator" type="invalid"/>
+        <Option name="decimals" type="int" value="6"/>
+        <Option name="rounding_type" type="int" value="0"/>
+        <Option name="show_leading_degree_zeros" type="bool" value="false"/>
+        <Option name="show_leading_zeros" type="bool" value="false"/>
+        <Option name="show_plus" type="bool" value="false"/>
+        <Option name="show_suffix" type="bool" value="false"/>
+        <Option name="show_thousand_separator" type="bool" value="true"/>
+        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="thousand_separator" type="invalid"/>
+      </Option>
+    </GeographicCoordinateFormat>
+    <CoordinateCustomCrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+        <srsid>3452</srsid>
+        <srid>4326</srid>
+        <authid>EPSG:4326</authid>
+        <description>WGS 84</description>
+        <projectionacronym>longlat</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>true</geographicflag>
+      </spatialrefsys>
+    </CoordinateCustomCrs>
+  </ProjectDisplaySettings>
+  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="">
+    <timeStampFields/>
+  </ProjectGpsSettings>
+</qgis>
